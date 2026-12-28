@@ -11,7 +11,7 @@ I'm looking for my first full-time role as a Junior Software Developer, Junior A
 **[Nappi](https://github.com/oferElz/Nappi)** · Python, FastAPI, React, TypeScript, PostgreSQL, IoT<br>
 A baby sleep monitor, from the device on the crib to the app on the parent's phone. My final project, built with Oran Efroni.
 
-**[BiteMe](https://github.com/David-Zorin/BiteMe)** · Java, JavaFX, MySQL<br>
+**[BiteMe](https://github.com/tomerot/bite-me)** · Java, JavaFX, MySQL<br>
 A desktop system for a food-ordering company, covering an order from start to finish. Customers order for takeaway or delivery, now or in advance, and restaurants approve and prepare the orders. Managers follow the business through monthly and quarterly reports, which the server creates in the background. It has five user types, each with its own screens, and many clients can connect to one server over TCP.
 
 **[Kakadoo Engine](https://github.com/tomerot/kakadoo-engine)** · Python, NLP (NLTK), Firebase, Gemini API<br>
