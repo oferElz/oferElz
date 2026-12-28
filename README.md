@@ -20,6 +20,12 @@ A search engine for AWS topics. It crawls pages, uses NLP to process their text,
 **[BaDingDong](https://github.com/oferElz/BadingDong)** · Next.js, TypeScript, MongoDB<br>
 An attendance system for colleges, with separate areas for admins, lecturers and students.
 
+**[Family Archive](https://github.com/oferElz/family-archive)** · Next.js, React, TypeScript, Google Drive API<br>
+A private website for my family's old photos, letters and postcards. It started when my mother wanted to save the photos from my grandmother's house.
+
+**[Secure File Transfer](https://github.com/oferElz/secure-file-transfer)** · Python<br>
+A desktop app that encrypts and signs files, with IDEA, ECDSA and a knapsack key exchange written from scratch.
+
 ## What I work with
 
 - **Languages:** Python, C++, C, TypeScript, Java
